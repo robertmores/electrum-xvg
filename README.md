@@ -30,7 +30,3 @@ python2 electrum-xvg
 ## Security
 
 Keep the seed phrase and private keys offline. Anyone with either can control the wallet. Test recovery and outgoing transactions with a small amount first.
-
-## License & provenance
-
-Released under [GNU GPL v3](LICENCE). This codebase originates from the [Verge Electrum XVG project](https://github.com/vergecurrency/electrum-xvg).
